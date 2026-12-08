@@ -1,0 +1,81 @@
+{
+  "random_seed": 42,
+  "split": {
+    "train_size": 800,
+    "test_size": 200,
+    "stratified": true
+  },
+  "selected_model": {
+    "model_name": "SoftStacking(GB + RF + ExtraTrees + MLP -> LogReg)",
+    "roc_auc": 0.8394,
+    "accuracy": 0.8,
+    "precision": 0.8165,
+    "recall": 0.9214,
+    "f1": 0.8658
+  },
+  "all_experiments": [
+    {
+      "model_name": "RandomForest (baseline)",
+      "cv_roc_auc": 0.7771,
+      "test_roc_auc": 0.8167,
+      "accuracy": 0.79,
+      "precision": 0.7988,
+      "recall": 0.9357,
+      "f1": 0.8618
+    },
+    {
+      "model_name": "RandomForest (tuned)",
+      "cv_roc_auc": 0.7881,
+      "test_roc_auc": 0.8356,
+      "accuracy": 0.795,
+      "precision": 0.8613,
+      "recall": 0.8429,
+      "f1": 0.852
+    },
+    {
+      "model_name": "ExtraTrees (tuned)",
+      "cv_roc_auc": 0.7846,
+      "test_roc_auc": 0.8283,
+      "accuracy": 0.77,
+      "precision": 0.8615,
+      "recall": 0.8,
+      "f1": 0.8296
+    },
+    {
+      "model_name": "GradientBoosting (tuned)",
+      "cv_roc_auc": 0.7755,
+      "test_roc_auc": 0.827,
+      "accuracy": 0.77,
+      "precision": 0.8052,
+      "recall": 0.8857,
+      "f1": 0.8435
+    },
+    {
+      "model_name": "HistGradientBoosting",
+      "cv_roc_auc": 0.7665,
+      "test_roc_auc": 0.8092,
+      "accuracy": 0.8,
+      "precision": 0.8289,
+      "recall": 0.9,
+      "f1": 0.863
+    },
+    {
+      "model_name": "MLPClassifier (64-32)",
+      "cv_roc_auc": 0.5929,
+      "test_roc_auc": 0.7937,
+      "accuracy": 0.76,
+      "precision": 0.7706,
+      "recall": 0.9357,
+      "f1": 0.8452
+    },
+    {
+      "model_name": "SoftVoting (4 models)",
+      "cv_roc_auc": 0.7885,
+      "test_roc_auc": 0.8398,
+      "accuracy": 0.8,
+      "precision": 0.8289,
+      "recall": 0.9,
+      "f1": 0.863
+    }
+  ]
+}
